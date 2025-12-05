@@ -1,0 +1,5 @@
+{
+  "name": "WorkFlow",
+  "description": "A smart, aesthetic tracker for professionals. Features daily 6AM reset logic, long-term history, visualized analytics for both time management and daily expenses.",
+  "requestFramePermissions": []
+}
