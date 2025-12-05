@@ -74,7 +74,7 @@ export const Dashboard: React.FC = () => {
           <div className="text-4xl font-bold text-white mb-1">
             {data.avgSleepHours.toFixed(1)} <span className="text-lg text-slate-500 font-normal">hrs</span>
           </div>
-          <div className="text-xs text-slate-500">Goal: > 7.5 hrs</div>
+          <div className="text-xs text-slate-500">Goal: &gt; 7.5 hrs</div>
         </div>
 
         {/* System 4: Skills */}
